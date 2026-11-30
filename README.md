@@ -1,170 +1,179 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=200&section=header&text=SHIV%20KARTHIK&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20WEB%20DEVELOPMENT&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=210&section=header&text=SHIV%20KARTHIK&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20WEB%20DEVELOPMENT&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
-### Curious by nature. Analytical by mindset.
+### `G H O S T S I G N A L`
 
-`Computer Engineering Student` • `Cybersecurity` • `Web Development`
+**Curious by nature. Analytical by mindset.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-0B1117?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/shivkarthik25comp-pixel)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0B1117?style=for-the-badge&logo=kalilinux&logoColor=22D3EE)](https://github.com/shivkarthik25comp-pixel)
+[![Web Development](https://img.shields.io/badge/Web_Development-0B1117?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6)](https://github.com/shivkarthik25comp-pixel)
 
 </div>
 
 ---
 
-## `01 / WHOAMI`
+## `01 / ABOUT ME`
 
-```bash
-shiv@ghostsignal:~$ whoami
-```
+Hey! I'm **Shiv Karthik**, a Computer Engineering student interested in understanding how technology works, how systems can be secured, and how useful applications are built.
 
-Hey! I'm **Shiv Karthik Manoj Nair**, a Computer Engineering student passionate about **Cybersecurity and Web Development**.
+I'm currently exploring two areas:
 
-I enjoy exploring security concepts, understanding how systems and networks work, and building modern web applications.
+- **Cybersecurity** — Learning networking, security fundamentals, ethical hacking, and application security.
+- **Web Development** — Building websites and exploring frontend and backend technologies.
 
-I'm continuously learning, experimenting and developing practical projects while strengthening my technical skills.
+I enjoy experimenting with new tools, solving problems, and turning ideas into practical projects.
 
 ```python
-class ShivKarthik:
+class Developer:
 
-    role = "Computer Engineering Student"
+    def __init__(self):
+        self.name = "Shiv Karthik"
+        self.focus = ["Cybersecurity", "Web Development"]
+        self.languages = ["Python", "C", "Java"]
+        self.mindset = "Learn. Build. Improve."
 
-    interests = [
-        "Cybersecurity",
-        "Web Development"
-    ]
+    def current_status(self):
+        return "Always exploring something new."
 
-    languages = ["Python", "C", "Java"]
-
-    philosophy = "Think. Build. Test. Learn."
-
-    def mission(self):
-        return "Learning, building and securing."
+me = Developer()
 ```
 
-## `02 / CYBERSECURITY RADAR`
+---
+
+## `02 / PROJECT CONTROL ROOM`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-NETWORK_SECURITY-123C50?style=for-the-badge&logo=wireshark&logoColor=22D3EE" />
-<img src="https://img.shields.io/badge/02-WEB_SECURITY-123C50?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
-
-<img src="https://img.shields.io/badge/03-ETHICAL_HACKING-242038?style=for-the-badge&logo=kalilinux&logoColor=8B5CF6" />
-<img src="https://img.shields.io/badge/04-APPLICATION_SECURITY-242038?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/PROJECTS-03-0B1117?style=for-the-badge&labelColor=123C50&color=22D3EE" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-0B1117?style=for-the-badge&labelColor=242038&color=8B5CF6" />
 
 </div>
 
-### Radar coordinates
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Security Domain | Exploration |
-|---|---|
-| Network Security | Traffic analysis & networking |
-| Web Security | Web vulnerabilities |
-| Ethical Hacking | Authorized security testing |
-| Application Security | Secure application development |
+### `01 — INDEXX`
+
+A project in my development journey, focused on building and exploring web-based solutions.
+
+[↗ View Repository](https://github.com/shivkarthik25comp-pixel/IndexX)
+
+</td>
+<td width="50%" valign="top">
+
+### `02 — TAPAS WEBSITE`
+
+A website project for the TAPAS Meditation and Wellness Club at Pillai College of Engineering.
+
+[↗ View Repository](https://github.com/tapastechteam/Tapas-Website)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `03 — ASSETFLOW`
+
+A collaborative project exploring practical software development.
+
+[↗ View Repository](https://github.com/zenorbits/AssetFlow)
+
+</td>
+<td width="50%" valign="top">
+
+### `04 — NEXT BUILD`
+
+Currently exploring new ideas in Cybersecurity and Web Development.
+
+**More experiments coming soon.**
+
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 ```text
-[ RADAR STATUS ]
-
-NETWORK SECURITY       [ EXPLORING ]
-WEB SECURITY           [ EXPLORING ]
-ETHICAL HACKING        [ LEARNING ]
-APPLICATION SECURITY   [ EXPLORING ]
-
-SIGNAL: ACTIVE
-MISSION: CONTINUOUS LEARNING
+┌──────────────────────────────────────────┐
+│           GHOSTSIGNAL / CONSOLE          │
+├──────────────────────────────────────────┤
+│  FOCUS          : CYBERSECURITY          │
+│  SECONDARY      : WEB DEVELOPMENT        │
+│  MODE           : BUILD / LEARN / REPEAT │
+│  SIGNAL         : ACTIVE                 │
+└──────────────────────────────────────────┘
 ```
 
+</div>
 
+---
 
-## `02 / CURRENT OPERATIONS`
+## `03 / TECHNOLOGY STACK`
 
-| Domain | Focus |
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,java" />
+</p>
+
+### Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs" />
+</p>
+
+### Tools & Environment
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
+
+---
+
+## `04 / CURRENT OPERATIONS`
+
+| Domain | Current Focus |
 |---|---|
-| Cybersecurity | Ethical Hacking & Security Fundamentals |
-| Web Development | Frontend & Backend Development |
-| Programming | Python, C & Java |
-| Tools | Git, GitHub, VS Code & Linux |
+| Cybersecurity | Security fundamentals and ethical hacking |
+| Networking | Network concepts and traffic analysis |
+| Web Development | Frontend and backend development |
+| Programming | Python, C and Java |
+| Problem Solving | Improving logic and coding skills |
 
-## `03 / AREAS OF INTEREST`
+---
 
-- Cybersecurity and ethical hacking
-- Network and application security
-- Web development
-- Frontend and backend technologies
-- Building secure web applications
-
-*Learning and experimenting in authorized environments.*
-
-## `04 / PROJECT ARCHIVE`
-
-| Project | Description |
-|---|---|
-| [IndexX](https://github.com/shivkarthik25comp-pixel/IndexX) | Software development project |
-| [TAPAS Website](https://github.com/tapastechteam/Tapas-Website) | Heartfulness club website |
-| [AssetFlow](https://github.com/zenorbits/AssetFlow) | Software development project |
-| Packet Sniffer | Network traffic analysis project |
-| PrevIQ | Previous-year question paper platform |
-
-## `05 / TECHNOLOGY STACK`
-
-**Programming Languages**
-
-![Languages](https://skillicons.dev/icons?i=python,c,java)
-
-**Web Development**
-
-![Web Technologies](https://skillicons.dev/icons?i=html,css,js,react,nodejs,bootstrap)
-
-**Tools & Platforms**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
-
-## `06 / LEARNING TERMINAL`
-
-```bash
-shiv@ghostsignal:~$ ./status.sh
-
-[ACTIVE] Cybersecurity fundamentals
-[ACTIVE] Web development
-[ACTIVE] Python programming
-[ACTIVE] Linux exploration
-[ACTIVE] Network security concepts
-
-[MODE]   LEARNING
-[STATUS] MISSION IN PROGRESS
-```
-
-## `07 / GITHUB INTELLIGENCE`
+## `05 / GITHUB STATISTICS`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivkarthik25comp-pixel&show_icons=true&hide_border=true&theme=transparent&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9" width="95%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivkarthik25comp-pixel&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9&bg_color=0B1117" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivkarthik25comp-pixel&layout=compact&hide_border=true&theme=transparent&title_color=22D3EE&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivkarthik25comp-pixel&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9&bg_color=0B1117" />
 
-<img src="https://streak-stats.demolab.com?user=shivkarthik25comp-pixel&theme=transparent&hide_border=true&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE" width="95%" />
+<img src="https://streak-stats.demolab.com?user=shivkarthik25comp-pixel&theme=transparent&hide_border=true&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=888888" width="90%" />
 
 </div>
 
-## `08 / CONTRIBUTION SIGNAL`
+---
+
+## `06 / CONNECT`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shivkarthik25comp-pixel/shivkarthik25comp-pixel/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<a href="https://github.com/shivkarthik25comp-pixel">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-0B1117?style=for-the-badge&logo=github&logoColor=22D3EE" />
+</a>
+
+<br/><br/>
+
+**Open to learning, collaboration, and building interesting things.**
+
+*The signal never stops.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6554C0,50:123C50,100:0B1117&height=100&section=footer" width="100%" />
 
 </div>
-
-## `09 / CONNECT`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivkarthik25comp-pixel)
-
-<br/>
-
-**Think critically. Build intelligently. Secure responsibly.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=110&section=footer" width="100%" />
-
-</div>
-
