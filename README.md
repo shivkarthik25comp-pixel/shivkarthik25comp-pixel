@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=200&section=header&text=SHIV%20KARTHIK&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=200&section=header&text=SHIV%20KARTHIK&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20WEB%20DEVELOPMENT&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
 ### Curious by nature. Analytical by mindset.
 
-`Computer Engineering Student` • `Cybersecurity Learner` • `Developer`
+`Computer Engineering Student` • `Cybersecurity` • `Web Development`
 
 </div>
 
@@ -17,48 +17,46 @@
 shiv@ghostsignal:~$ whoami
 ```
 
-Hey! I'm **Shiv Karthik Manoj Nair**, a Computer Engineering student exploring the world of cybersecurity and software development.
+Hey! I'm **Shiv Karthik Manoj Nair**, a Computer Engineering student passionate about **Cybersecurity and Web Development**.
 
-I'm interested in understanding how systems work, exploring vulnerabilities, experimenting with Linux and building practical applications.
+I enjoy exploring security concepts, understanding how systems and networks work, and building modern web applications.
 
-I believe the best way to learn technology is to build, experiment, break things (ethically) and understand how to make them better.
+I'm continuously learning, experimenting and developing practical projects while strengthening my technical skills.
 
 ```python
 class ShivKarthik:
+
     role = "Computer Engineering Student"
 
     interests = [
         "Cybersecurity",
-        "Ethical Hacking",
-        "Linux & Networking",
-        "Software Development",
-        "Application Security"
+        "Web Development"
     ]
+
+    languages = ["Python", "C", "Java"]
 
     philosophy = "Think. Build. Test. Learn."
 
     def mission(self):
-        return "Turning curiosity into capability."
+        return "Learning, building and securing."
 ```
 
 ## `02 / CURRENT OPERATIONS`
 
-| Domain | Exploring |
+| Domain | Focus |
 |---|---|
-| Cybersecurity | Ethical hacking & security fundamentals |
-| Programming | Python, C, Java |
-| Systems | Linux & networking |
-| Development | Web technologies |
-| Problem Solving | Data Structures & Algorithms |
+| Cybersecurity | Ethical Hacking & Security Fundamentals |
+| Web Development | Frontend & Backend Development |
+| Programming | Python, C & Java |
+| Tools | Git, GitHub, VS Code & Linux |
 
-## `03 / SECURITY INTERESTS`
+## `03 / AREAS OF INTEREST`
 
-- Offensive security and ethical hacking
-- Network traffic analysis
-- Linux and command-line environments
-- Web application security
-- Vulnerability research
-- Secure software development
+- Cybersecurity and ethical hacking
+- Network and application security
+- Web development
+- Frontend and backend technologies
+- Building secure web applications
 
 *Learning and experimenting in authorized environments.*
 
@@ -72,31 +70,30 @@ class ShivKarthik:
 | Packet Sniffer | Network traffic analysis project |
 | PrevIQ | Previous-year question paper platform |
 
-## `05 / TECH ARSENAL`
+## `05 / TECHNOLOGY STACK`
 
-**Programming**
+**Programming Languages**
 
-![Languages](https://skillicons.dev/icons?i=python,c,java,js)
+![Languages](https://skillicons.dev/icons?i=python,c,java)
 
-**Development & Tools**
+**Web Development**
 
-![Tools](https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode)
+![Web Technologies](https://skillicons.dev/icons?i=html,css,js,react,nodejs,bootstrap)
 
-**Systems**
+**Tools & Platforms**
 
-![Systems](https://skillicons.dev/icons?i=linux,kali)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
 
 ## `06 / LEARNING TERMINAL`
 
 ```bash
 shiv@ghostsignal:~$ ./status.sh
 
-[ACTIVE] Python programming
 [ACTIVE] Cybersecurity fundamentals
-[ACTIVE] Linux exploration
-[ACTIVE] Networking concepts
 [ACTIVE] Web development
-[ACTIVE] Application security
+[ACTIVE] Python programming
+[ACTIVE] Linux exploration
+[ACTIVE] Network security concepts
 
 [MODE]   LEARNING
 [STATUS] MISSION IN PROGRESS
@@ -126,7 +123,7 @@ shiv@ghostsignal:~$ ./status.sh
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github)](https://github.com/shivkarthik25comp-pixel)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivkarthik25comp-pixel)
 
 <br/>
 
@@ -135,3 +132,4 @@ shiv@ghostsignal:~$ ./status.sh
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1117,45:123C50,100:6554C0&height=110&section=footer" width="100%" />
 
 </div>
+
