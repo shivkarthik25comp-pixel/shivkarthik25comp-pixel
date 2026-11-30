@@ -41,6 +41,41 @@ class ShivKarthik:
         return "Learning, building and securing."
 ```
 
+## `02 / CYBERSECURITY RADAR`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-NETWORK_SECURITY-123C50?style=for-the-badge&logo=wireshark&logoColor=22D3EE" />
+<img src="https://img.shields.io/badge/02-WEB_SECURITY-123C50?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
+
+<img src="https://img.shields.io/badge/03-ETHICAL_HACKING-242038?style=for-the-badge&logo=kalilinux&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/04-APPLICATION_SECURITY-242038?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6" />
+
+</div>
+
+### Radar coordinates
+
+| Security Domain | Exploration |
+|---|---|
+| Network Security | Traffic analysis & networking |
+| Web Security | Web vulnerabilities |
+| Ethical Hacking | Authorized security testing |
+| Application Security | Secure application development |
+
+```text
+[ RADAR STATUS ]
+
+NETWORK SECURITY       [ EXPLORING ]
+WEB SECURITY           [ EXPLORING ]
+ETHICAL HACKING        [ LEARNING ]
+APPLICATION SECURITY   [ EXPLORING ]
+
+SIGNAL: ACTIVE
+MISSION: CONTINUOUS LEARNING
+```
+
+
+
 ## `02 / CURRENT OPERATIONS`
 
 | Domain | Focus |
